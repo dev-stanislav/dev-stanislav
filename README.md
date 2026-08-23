@@ -26,7 +26,7 @@
 
 ---
 
-### 🛠️ Tech Stack & Tools
+### 🛠️ Using 
 
 <p align="center">
   <a href="https://skillicons.dev">
