@@ -13,7 +13,7 @@
     <a href="https://werte.dev">
       <img src="https://img.shields.io/badge/Website-werte.dev-5865F2?style=for-the-badge&logo=internetexplorer&logoColor=white" alt="Website" />
     </a>
-    <a href="https://t.me/nyaarchli">
+    <a href="https://t.me/chefmiss">
       <img src="https://img.shields.io/badge/Telegram-nyaarchli-26A69A?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
     </a>
   </p>
