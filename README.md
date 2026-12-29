@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="./assets/stanislav.svg" width="100%" alt="Stanislav">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/stanislav.svg">
+    <img src="./assets/stanislav-motion.svg" width="100%" alt="Stanislav">
+  </picture>
 </p>
 
 <p align="center">
