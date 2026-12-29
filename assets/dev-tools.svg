@@ -45,6 +45,6 @@
     <rect x=".5" y=".5" width="50" height="35" rx="5.5" class="side"/>
     <rect x="2.5" y=".5" width="46" height="30" rx="5" class="top"/>
     <rect x="3" y="1" width="45" height="29" rx="5" class="light" style="animation-delay:3.85s"/>
-    <path transform="translate(15.5 6)" fill="#fff2d9" d="M4 1h4v5H4zm8 0h4v5h-4zM0 6h3v5H0zm17 0h3v5h-3zM8 7h4v2h2v2h2v5h-2v1h-3v-1H9v1H6v-1H4v-5h2V9h2z"/>
+    <path d="M35 9v10H17m6-6-6 6 6 6" fill="none" stroke="#fff2d9" stroke-width="3" stroke-linecap="square"/>
   </g>
 </svg>

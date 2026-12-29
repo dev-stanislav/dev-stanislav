@@ -1,9 +1,5 @@
 <p align="center">
-  <img src="./assets/stanislav.webp" width="100%" alt="Stanislav — a tabby kitten on a backlit keyboard at sunset">
-</p>
-
-<p align="center">
-  <strong>I write the code. The cat tests the&nbsp;keyboard.</strong>
+  <img src="./assets/stanislav.svg" width="100%" alt="Stanislav">
 </p>
 
 <p align="center">
