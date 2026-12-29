@@ -1,73 +1,41 @@
-<div align="center">
-
-  <!-- Твоє фото (кругле) -->
-  <img src="https://github.com/dev-stanislav.png" width="150" height="150" style="border-radius: 50%;" alt="Stanislav's Photo" />
-
-  <h1>Hey There! 👋</h1>
-
-  <p>
-    <b>I'm Stanislav</b> — I work on a ton of random projects in my free time.
-  </p>
-
-  <p>
-    <a href="https://werte.dev">
-      <img src="https://img.shields.io/badge/Website-werte.dev-5865F2?style=for-the-badge&logo=internetexplorer&logoColor=white" alt="Website" />
-    </a>
-    <a href="https://t.me/chefmiss">
-      <img src="https://img.shields.io/badge/Telegram-nyaarchli-26A69A?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
-    </a>
-  </p>
-
-  <p>
-    <img src="https://komarev.com/ghpvc/?username=dev-stanislav&color=5865f2&style=for-the-badge" alt="Profile Views" />
-  </p>
-
-</div>
-
----
-
-### 🛠️ Using 
-
 <p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=cs,cpp,c,py,java,html,css,js,ts,rust,docker,linux,git,github,arch,vscode,cmake,postgres&perline=9" alt="Usage" />
-  </a>
+  <img src="./assets/stanislav.webp" width="100%" alt="Stanislav — a tabby kitten on a backlit keyboard at sunset">
 </p>
 
----
+<p align="center">
+  <strong>I write the code. The cat tests the&nbsp;keyboard.</strong>
+</p>
 
-### 🚀 Learning Now
+<p align="center">
+  <a href="https://werte.dev"><img src="./assets/web.svg" height="30" alt="werte.dev"></a>
+  <a href="https://t.me/chefmiss"><img src="./assets/telegram.svg" height="30" alt="Telegram channel"></a>
+  <a href="https://discord.com/users/1131156149589250109"><img src="./assets/discord.svg" height="30" alt="Discord profile"></a>
+</p>
 
-<div align="center">
-  <a href="https://docs.microsoft.com/en-us/dotnet/csharp/">
-    <img src="https://img.shields.io/badge/Learning-C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white" alt="Learning C#" />
-    <img src="https://img.shields.io/badge/Learning-C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white" alt="Learning C#" />
-    <img src="https://img.shields.io/badge/Learning-C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white" alt="Learning C#" />
-    <img src="https://img.shields.io/badge/Learning-C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white" alt="Learning C#" />
-    <img src="https://img.shields.io/badge/Learning-C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white" alt="Learning C#" />
-  </a>
+<h3 align="center"><a href="https://github.com/dev-stanislav?tab=repositories"><img src="./assets/projects.svg" width="100%" alt="Projects — browse all repositories"></a></h3>
 
----
+<p align="center">
+  <a href="https://github.com/dev-stanislav/OS"><img src="./assets/minios.svg" width="49%" alt="MiniOS — a 32-bit OS with its own desktop and terminal, written in C and NASM"></a>
+  <a href="https://github.com/dev-stanislav/ajazzak820max-linux"><img src="./assets/ak820.svg" width="49%" alt="AK820 Linux — a Rust and GTK utility for the Fn keys and keyboard display"></a>
+  <a href="https://github.com/dev-stanislav/Metalik"><img src="./assets/metalik.svg" width="49%" alt="Metalik — an iPhone metal detector built with Swift and UIKit"></a>
+  <a href="https://github.com/dev-stanislav/TreeCreate"><img src="./assets/treecreate.svg" width="49%" alt="TreeCreate — a Python tool that saves a directory tree as plain text"></a>
+</p>
 
-### 📊 GitHub Statistics
+<h3 align="center"><img src="./assets/toolbox.svg" width="100%" alt="Toolbox"></h3>
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=dev-stanislav&show_icons=true&theme=dark&hide_border=true" height="160" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dev-stanislav&layout=compact&theme=dark&hide_border=true" height="160" alt="Top Languages" />
-</div>
+<p align="center">
+  <img src="./assets/languages.svg" width="320" alt="C, C++, Rust, Python, JavaScript">
+  <img src="./assets/web-stack.svg" width="320" alt="Swift, Java, TypeScript, HTML, CSS"><br>
+  <img src="./assets/tools.svg" width="320" alt="Arch Linux, Docker, Git, GitHub">
+  <img src="./assets/dev-tools.svg" width="320" alt="CMake, VS Code, PostgreSQL">
+</p>
 
-<br />
+<p align="center">Currently learning <a href="https://learn.microsoft.com/en-us/dotnet/csharp/">C#</a>.</p>
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=dev-stanislav&theme=dark&hide_border=true" alt="GitHub Streak" />
-</div>
-
----
-
-### 🎮 Discord Live Status (via Lanyard)
-
-<div align="center">
-  <a href="https://discord.com">
-    <img src="https://lanyard.cnrad.dev/api/1131156149589250109?bg=0d1117&titleColor=fff&textColor=ccc&iconColor=5865f2&hideDiscrim=true" alt="Discord Status" />
-  </a>
-</div>
+<details align="center">
+  <summary>GitHub activity</summary>
+  <br>
+  <a href="https://github.com/dev-stanislav?tab=overview"><img src="https://streak-stats.demolab.com/?user=dev-stanislav&amp;hide_border=true&amp;background=190E18&amp;ring=FF6F61&amp;fire=FFB16E&amp;currStreakNum=FFF0DB&amp;sideNums=FFF0DB&amp;currStreakLabel=FF8C77&amp;sideLabels=FFF0DB&amp;dates=D5ABAE&amp;stroke=582634&amp;border_radius=12" width="495" alt="Stanislav's GitHub contribution streak"></a>
+  <br>
+  <img src="https://komarev.com/ghpvc/?username=dev-stanislav&amp;color=b61e39&amp;style=flat-square" alt="Profile views">
+</details>

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="37" viewBox="0 0 320 37" role="img" aria-label="Swift, Java, TypeScript, HTML, CSS">
+  <defs>
+    <linearGradient id="cap" x2="0" y2="1">
+      <stop stop-color="#42212e"/><stop offset="1" stop-color="#281522"/>
+    </linearGradient>
+    <linearGradient id="accent" x2="0" y2="1">
+      <stop stop-color="#ed4948"/><stop offset="1" stop-color="#b61e39"/>
+    </linearGradient>
+  </defs>
+  <style>
+    text {fill:#ffeed7; font:bold 13.5px Consolas, 'Liberation Mono', monospace; text-anchor:middle}
+    .side {fill:#591c2c;stroke:#7b2837}
+    .top {fill:url(#cap);stroke:#9d4748}
+    .red .side {fill:#8f132a;stroke:#ab2535}
+    .red .top {fill:url(#accent);stroke:#ff8065}
+    .light {fill:#ff543c;opacity:0}
+    @media (prefers-reduced-motion:no-preference) {
+      .light {animation:backlight 9s ease-in-out infinite}
+      @keyframes backlight {0%,22%,100% {opacity:0} 10% {opacity:.34}}
+    }
+  </style>
+  <g transform="translate(0 0)">
+    <rect width="59" height="37" rx="6" fill="#120b13"/>
+    <rect x=".5" y=".5" width="58" height="35" rx="5.5" class="side"/>
+    <rect x="2.5" y=".5" width="54" height="30" rx="5" class="top"/>
+    <rect x="3" y="1" width="53" height="29" rx="5" class="light" style="animation-delay:1.90s"/>
+    <text x="29.5" y="20">Swift</text>
+  </g>
+  <g transform="translate(63 0)">
+    <rect width="51" height="37" rx="6" fill="#120b13"/>
+    <rect x=".5" y=".5" width="50" height="35" rx="5.5" class="side"/>
+    <rect x="2.5" y=".5" width="46" height="30" rx="5" class="top"/>
+    <rect x="3" y="1" width="45" height="29" rx="5" class="light" style="animation-delay:2.21s"/>
+    <text x="25.5" y="20">Java</text>
+  </g>
+  <g transform="translate(118 0)">
+    <rect width="99" height="37" rx="6" fill="#120b13"/>
+    <rect x=".5" y=".5" width="98" height="35" rx="5.5" class="side"/>
+    <rect x="2.5" y=".5" width="94" height="30" rx="5" class="top"/>
+    <rect x="3" y="1" width="93" height="29" rx="5" class="light" style="animation-delay:2.49s"/>
+    <text x="49.5" y="20">TypeScript</text>
+  </g>
+  <g transform="translate(221 0)">
+    <rect width="51" height="37" rx="6" fill="#120b13"/>
+    <rect x=".5" y=".5" width="50" height="35" rx="5.5" class="side"/>
+    <rect x="2.5" y=".5" width="46" height="30" rx="5" class="top"/>
+    <rect x="3" y="1" width="45" height="29" rx="5" class="light" style="animation-delay:3.00s"/>
+    <text x="25.5" y="20">HTML</text>
+  </g>
+  <g transform="translate(276 0)">
+    <rect width="44" height="37" rx="6" fill="#120b13"/>
+    <rect x=".5" y=".5" width="43" height="35" rx="5.5" class="side"/>
+    <rect x="2.5" y=".5" width="39" height="30" rx="5" class="top"/>
+    <rect x="3" y="1" width="38" height="29" rx="5" class="light" style="animation-delay:3.28s"/>
+    <text x="22" y="20">CSS</text>
+  </g>
+</svg>

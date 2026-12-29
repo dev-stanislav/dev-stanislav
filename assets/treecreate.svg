@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="148" role="img" aria-labelledby="heading subtitle">
+  <title id="heading">TreeCreate</title>
+  <desc id="subtitle">Save a directory tree as a plain text file. Built with Python.</desc>
+  <defs>
+    <linearGradient id="base" x2="1" y2=".2">
+      <stop stop-color="#130f18"/><stop offset="1" stop-color="#111920"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#29c6b9" stop-opacity=".32"/><stop offset="1" stop-color="#29c6b9" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="8" height="8" patternUnits="userSpaceOnUse">
+      <rect x="2" y="2" width="1.5" height="1.5" fill="#80e3c2" opacity=".29"/>
+    </pattern>
+    <linearGradient id="fade"><stop offset=".45"/><stop offset="1" stop-color="white"/></linearGradient>
+    <mask id="right"><rect width="100%" height="100%" fill="url(#fade)"/></mask>
+    <path id="name" d="M0 0h5v1h-5zM2 1h1v1h-1zM2 2h1v1h-1zM2 3h1v1h-1zM2 4h1v1h-1zM2 5h1v1h-1zM2 6h1v1h-1zM6 2h1v1h-1zM8 2h2v1h-2zM6 3h2v1h-2zM10 3h1v1h-1zM6 4h1v1h-1zM6 5h1v1h-1zM6 6h1v1h-1zM13 2h3v1h-3zM12 3h1v1h-1zM16 3h1v1h-1zM12 4h5v1h-5zM12 5h1v1h-1zM13 6h4v1h-4zM19 2h3v1h-3zM18 3h1v1h-1zM22 3h1v1h-1zM18 4h5v1h-5zM18 5h1v1h-1zM19 6h4v1h-4zM25 0h4v1h-4zM24 1h1v1h-1zM24 2h1v1h-1zM24 3h1v1h-1zM24 4h1v1h-1zM24 5h1v1h-1zM25 6h4v1h-4zM30 2h1v1h-1zM32 2h2v1h-2zM30 3h2v1h-2zM34 3h1v1h-1zM30 4h1v1h-1zM30 5h1v1h-1zM30 6h1v1h-1zM37 2h3v1h-3zM36 3h1v1h-1zM40 3h1v1h-1zM36 4h5v1h-5zM36 5h1v1h-1zM37 6h4v1h-4zM43 2h3v1h-3zM46 3h1v1h-1zM43 4h4v1h-4zM42 5h1v1h-1zM46 5h1v1h-1zM43 6h4v1h-4zM49 1h1v1h-1zM48 2h4v1h-4zM49 3h1v1h-1zM49 4h1v1h-1zM49 5h1v1h-1zM52 5h1v1h-1zM50 6h2v1h-2zM55 2h3v1h-3zM54 3h1v1h-1zM58 3h1v1h-1zM54 4h5v1h-5zM54 5h1v1h-1zM55 6h4v1h-4z"/>
+    <path id="link" d="M3 0h6v6H7V3H6v1H5v1H4v1H3v1H2v1H0V6h1V5h1V4h1V3h1V2H3z"/>
+  </defs>
+  <style>
+    text {font: 15px 'Segoe UI', Helvetica, Arial, sans-serif;fill:#f3e8e5}
+    .tech {font:bold 13px Consolas, 'Liberation Mono', monospace;fill:#80e3c2}
+    .copy {transform:translate(22px,25px)}
+    .label {transform:scale(2.65)}
+    .device {transform:translate(-133px,20px) scale(3.25)}
+    .small {display:none}
+    @media (max-width:354px) {
+      .copy {transform:translate(15px,25px)}
+      .label {transform:scale(2.3)}
+      .device {transform:translate(-102px,30px) scale(2.6)}
+      text {font-size:13px}
+    }
+    @media (max-width:285px) {
+      .wide {display:none}
+      .small {display:inline}
+      text {font-size:13px}
+    }
+    @media (max-width:144px) {
+      .tiny {transform:scale(.84)}
+      text {font-size:12px}
+    }
+  </style>
+  <svg x=".5%" y="2" width="99%" height="144">
+  <rect width="100%" height="100%" rx="12" fill="url(#base)"/>
+  <rect width="100%" height="100%" rx="12" fill="url(#dots)" mask="url(#right)"/>
+  <rect width="100%" height="100%" rx="12" fill="none" stroke="#80e3c2" stroke-opacity=".35" stroke-width="2"/>
+  <defs><g id="sprite" shape-rendering="crispEdges">
+    <ellipse cx="18" cy="16" rx="23" ry="22" fill="url(#glow)"/>
+    <ellipse cx="18" cy="29" rx="14" ry="1.5" fill="#04030e" opacity=".5"/>
+    <path fill="#100912" d="M4 9h10v15h-10zM3 10h12v13h-12zM4 12h25v16h-25zM3 13h27v14h-27zM5 27h22v2h-22zM6 28h21v2h-21z"/>
+    <path fill="#83d6b6" d="M5 10h8v13h-8zM4 11h10v11h-10z"/>
+    <path fill="#32747b" d="M5 13h23v14h-23zM4 14h25v12h-25z"/>
+    <path fill="#bcffc7" d="M5 10h7v1h-7zM4 11h1v9h-1z"/>
+    <path fill="#18495b" d="M7 15h20v11h-20zM6 16h2v11h-2z"/>
+    <path fill="#7dc69a" d="M18 6h1v10h-1zM17 7h1v2h-1zM16 6h1v2h-1zM15 6h1v1h-1zM19 5h1v2h-1z"/>
+    <path fill="#45887c" d="M12 3h4v4h-4zM13 5h4v3h-4zM11 3h1v2h-1zM19 4h5v3h-5zM21 2h5v3h-5zM19 3h3v3h-3z"/>
+    <path fill="#83d6b6" d="M11 3h4v1h-4zM12 4h4v1h-4zM14 5h3v1h-3zM19 4h4v1h-4zM20 3h5v1h-5zM22 2h4v1h-4z"/>
+    <path fill="#bcffc7" d="M11 3h3v1h-3zM23 2h3v1h-3z"/>
+    <path fill="#e1c7a6" d="M10 14h15v6h-15zM12 13h10v1h-10zM13 12h9v1h-9z"/>
+    <path fill="#ffedb3" d="M10 14h14v1h-14zM13 12h9v1h-9zM8 16h16v5h-16z"/>
+    <path fill="#c9855e" d="M13 14h6v1h-6zM11 16h8v1h-8z"/>
+    <path fill="#100912" d="M10 17h24v3h-24zM10 18h23v3h-23z"/>
+    <path fill="#32747b" d="M11 18h22v2h-22z"/>
+    <path fill="#83d6b6" d="M11 18h21v2h-21z"/>
+    <path fill="#bcffc7" d="M11 18h1v2h-1z"/>
+    <path fill="#57a19a" d="M31 19h1v1h-1z"/>
+    <path fill="#100912" d="M9 19h24v3h-24zM9 20h23v3h-23z"/>
+    <path fill="#32747b" d="M10 20h22v2h-22z"/>
+    <path fill="#83d6b6" d="M10 20h21v2h-21z"/>
+    <path fill="#bcffc7" d="M10 20h1v2h-1z"/>
+    <path fill="#57a19a" d="M30 21h1v1h-1z"/>
+    <path fill="#100912" d="M8 21h24v3h-24zM8 22h23v3h-23z"/>
+    <path fill="#32747b" d="M9 22h22v2h-22z"/>
+    <path fill="#83d6b6" d="M9 22h21v2h-21z"/>
+    <path fill="#bcffc7" d="M9 22h1v2h-1z"/>
+    <path fill="#57a19a" d="M29 23h1v1h-1z"/>
+    <path fill="#100912" d="M7 23h24v3h-24zM7 24h23v3h-23z"/>
+    <path fill="#32747b" d="M8 24h22v2h-22z"/>
+    <path fill="#83d6b6" d="M8 24h21v2h-21z"/>
+    <path fill="#bcffc7" d="M8 24h1v2h-1z"/>
+    <path fill="#57a19a" d="M28 25h1v1h-1z"/>
+    <path fill="#100912" d="M6 25h24v3h-24zM6 26h23v3h-23z"/>
+    <path fill="#32747b" d="M7 26h22v2h-22z"/>
+    <path fill="#83d6b6" d="M7 26h21v2h-21z"/>
+    <path fill="#bcffc7" d="M7 26h1v2h-1z"/>
+    <path fill="#57a19a" d="M27 27h1v1h-1z"/>
+    <path fill="#bcffc7" d="M11 18h21v1h-21z"/>
+    <path fill="#32747b" d="M7 28h20v1h-20z"/>
+    <path fill="#18495b" d="M15 20h1v6h-1zM16 21h3v1h-3zM16 24h3v1h-3zM19 20h3v2h-3zM19 23h3v2h-3z"/>
+    <path fill="#bcffc7" d="M5 5h3v1h-3zM6 4h1v3h-1z"/>
+    <path fill="#83d6b6" d="M30 9h3v1h-3zM31 8h1v3h-1z"/>
+    <path fill="#e0f6a9" d="M32 14h1v1h-1z"/>
+  </g></defs>
+  <g class="wide">
+    <svg x="100%" overflow="visible"><use href="#sprite" class="device"/></svg>
+    <g class="copy">
+      <g class="label" fill="#fff1dc">
+        <use href="#name"/>
+        <use href="#link" transform="translate(63 0) scale(.56)" fill="#80e3c2"/>
+      </g>
+      <text y="45">Save a directory tree as<tspan x="0" dy="20">a plain text file.</tspan></text>
+      <rect y="83" width="7" height="7" rx="1" fill="#80e3c2"/>
+      <text class="tech" x="15" y="91">Python</text>
+    </g>
+  </g>
+  <svg x="50%" class="small" overflow="visible">
+    <use href="#sprite" transform="translate(-42 7) scale(2.33)"/>
+    <g transform="translate(0 89)"><g class="tiny">
+      <use href="#name" transform="translate(-59 0) scale(2)" fill="#fff1dc"/>
+    </g></g>
+    <text y="126" text-anchor="middle" style="fill:#80e3c2">Folder to text</text>
+  </svg>
+  </svg>
+</svg>

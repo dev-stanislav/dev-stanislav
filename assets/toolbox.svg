@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="29" role="img" aria-label="TOOLBOX">
+  <defs>
+    <path id="spark" fill="#ff815e" d="M-1-6h2v4h1v1h4v2H2v1H1v4h-2V2h-1V1h-4v-2h4v-1h1z"/>
+    <linearGradient id="shine" x2="0" y2="1"><stop stop-color="#ff604d"/><stop offset="1" stop-color="#e93852"/></linearGradient>
+    <linearGradient id="rule"><stop stop-color="#e93852" stop-opacity="0"/><stop offset=".5" stop-color="#fa5544" stop-opacity=".7"/><stop offset="1" stop-color="#e93852" stop-opacity="0"/></linearGradient>
+    <mask id="gap"><rect width="100%" height="29" fill="white"/><rect x="50%" y="0" width="154" height="29" transform="translate(-77 0)"/></mask>
+  </defs>
+  <rect width="100%" y="14" height="1" fill="url(#rule)" mask="url(#gap)"/>
+  <svg x="50%" overflow="visible">
+    <path d="M0 0h5v1h-5zM2 1h1v1h-1zM2 2h1v1h-1zM2 3h1v1h-1zM2 4h1v1h-1zM2 5h1v1h-1zM2 6h1v1h-1zM8 0h3v1h-3zM7 1h1v1h-1zM11 1h1v1h-1zM7 2h1v1h-1zM11 2h1v1h-1zM7 3h1v1h-1zM11 3h1v1h-1zM7 4h1v1h-1zM11 4h1v1h-1zM7 5h1v1h-1zM11 5h1v1h-1zM8 6h3v1h-3zM15 0h3v1h-3zM14 1h1v1h-1zM18 1h1v1h-1zM14 2h1v1h-1zM18 2h1v1h-1zM14 3h1v1h-1zM18 3h1v1h-1zM14 4h1v1h-1zM18 4h1v1h-1zM14 5h1v1h-1zM18 5h1v1h-1zM15 6h3v1h-3zM21 0h1v1h-1zM21 1h1v1h-1zM21 2h1v1h-1zM21 3h1v1h-1zM21 4h1v1h-1zM21 5h1v1h-1zM21 6h5v1h-5zM28 0h4v1h-4zM28 1h1v1h-1zM32 1h1v1h-1zM28 2h1v1h-1zM32 2h1v1h-1zM28 3h4v1h-4zM28 4h1v1h-1zM32 4h1v1h-1zM28 5h1v1h-1zM32 5h1v1h-1zM28 6h4v1h-4zM36 0h3v1h-3zM35 1h1v1h-1zM39 1h1v1h-1zM35 2h1v1h-1zM39 2h1v1h-1zM35 3h1v1h-1zM39 3h1v1h-1zM35 4h1v1h-1zM39 4h1v1h-1zM35 5h1v1h-1zM39 5h1v1h-1zM36 6h3v1h-3zM42 0h1v1h-1zM46 0h1v1h-1zM42 1h1v1h-1zM46 1h1v1h-1zM43 2h1v1h-1zM45 2h1v1h-1zM44 3h1v1h-1zM43 4h1v1h-1zM45 4h1v1h-1zM42 5h1v1h-1zM46 5h1v1h-1zM42 6h1v1h-1zM46 6h1v1h-1z" transform="translate(-47 7) scale(2)" fill="url(#shine)"/>
+    <use href="#spark" x="-65" y="14"/><use href="#spark" x="65" y="14"/>
+  </svg>
+</svg>

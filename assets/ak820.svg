@@ -1,0 +1,211 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="148" role="img" aria-labelledby="heading subtitle">
+  <title id="heading">AK820 Linux</title>
+  <desc id="subtitle">Fix the Fn keys and put GIFs on the keyboard display. Built with Rust + GTK.</desc>
+  <defs>
+    <linearGradient id="base" x2="1" y2=".2">
+      <stop stop-color="#130f18"/><stop offset="1" stop-color="#21131a"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#ff831f" stop-opacity=".32"/><stop offset="1" stop-color="#ff831f" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="8" height="8" patternUnits="userSpaceOnUse">
+      <rect x="2" y="2" width="1.5" height="1.5" fill="#ffb766" opacity=".29"/>
+    </pattern>
+    <linearGradient id="fade"><stop offset=".45"/><stop offset="1" stop-color="white"/></linearGradient>
+    <mask id="right"><rect width="100%" height="100%" fill="url(#fade)"/></mask>
+    <path id="name" d="M1 0h3v1h-3zM0 1h1v1h-1zM4 1h1v1h-1zM0 2h1v1h-1zM4 2h1v1h-1zM0 3h5v1h-5zM0 4h1v1h-1zM4 4h1v1h-1zM0 5h1v1h-1zM4 5h1v1h-1zM0 6h1v1h-1zM4 6h1v1h-1zM6 0h1v1h-1zM10 0h1v1h-1zM6 1h1v1h-1zM9 1h1v1h-1zM6 2h1v1h-1zM8 2h1v1h-1zM6 3h2v1h-2zM6 4h1v1h-1zM8 4h1v1h-1zM6 5h1v1h-1zM9 5h1v1h-1zM6 6h1v1h-1zM10 6h1v1h-1zM13 0h3v1h-3zM12 1h1v1h-1zM16 1h1v1h-1zM12 2h1v1h-1zM16 2h1v1h-1zM13 3h3v1h-3zM12 4h1v1h-1zM16 4h1v1h-1zM12 5h1v1h-1zM16 5h1v1h-1zM13 6h3v1h-3zM19 0h3v1h-3zM18 1h1v1h-1zM22 1h1v1h-1zM22 2h1v1h-1zM21 3h1v1h-1zM20 4h1v1h-1zM19 5h1v1h-1zM18 6h5v1h-5zM25 0h3v1h-3zM24 1h1v1h-1zM28 1h1v1h-1zM24 2h1v1h-1zM27 2h2v1h-2zM24 3h1v1h-1zM26 3h1v1h-1zM28 3h1v1h-1zM24 4h2v1h-2zM28 4h1v1h-1zM24 5h1v1h-1zM28 5h1v1h-1zM25 6h3v1h-3zM34 0h1v1h-1zM34 1h1v1h-1zM34 2h1v1h-1zM34 3h1v1h-1zM34 4h1v1h-1zM34 5h1v1h-1zM34 6h5v1h-5zM41 0h1v1h-1zM40 2h2v1h-2zM41 3h1v1h-1zM41 4h1v1h-1zM41 5h1v1h-1zM40 6h3v1h-3zM44 2h4v1h-4zM44 3h1v1h-1zM48 3h1v1h-1zM44 4h1v1h-1zM48 4h1v1h-1zM44 5h1v1h-1zM48 5h1v1h-1zM44 6h1v1h-1zM48 6h1v1h-1zM50 2h1v1h-1zM54 2h1v1h-1zM50 3h1v1h-1zM54 3h1v1h-1zM50 4h1v1h-1zM54 4h1v1h-1zM50 5h1v1h-1zM54 5h1v1h-1zM51 6h4v1h-4zM56 2h1v1h-1zM60 2h1v1h-1zM57 3h1v1h-1zM59 3h1v1h-1zM58 4h1v1h-1zM57 5h1v1h-1zM59 5h1v1h-1zM56 6h1v1h-1zM60 6h1v1h-1z"/>
+    <path id="link" d="M3 0h6v6H7V3H6v1H5v1H4v1H3v1H2v1H0V6h1V5h1V4h1V3h1V2H3z"/>
+  </defs>
+  <style>
+    text {font: 15px 'Segoe UI', Helvetica, Arial, sans-serif;fill:#f3e8e5}
+    .tech {font:bold 13px Consolas, 'Liberation Mono', monospace;fill:#ffb766}
+    .copy {transform:translate(22px,25px)}
+    .label {transform:scale(2.65)}
+    .device {transform:translate(-133px,20px) scale(3.25)}
+    .small {display:none}
+    @media (max-width:354px) {
+      .copy {transform:translate(15px,25px)}
+      .label {transform:scale(2.3)}
+      .device {transform:translate(-102px,30px) scale(2.6)}
+      text {font-size:13px}
+    }
+    @media (max-width:285px) {
+      .wide {display:none}
+      .small {display:inline}
+      text {font-size:13px}
+    }
+    @media (max-width:144px) {
+      .tiny {transform:scale(.84)}
+      text {font-size:12px}
+    }
+  </style>
+  <svg x=".5%" y="2" width="99%" height="144">
+  <rect width="100%" height="100%" rx="12" fill="url(#base)"/>
+  <rect width="100%" height="100%" rx="12" fill="url(#dots)" mask="url(#right)"/>
+  <rect width="100%" height="100%" rx="12" fill="none" stroke="#ffb766" stroke-opacity=".35" stroke-width="2"/>
+  <defs><g id="sprite" shape-rendering="crispEdges">
+    <ellipse cx="18" cy="16" rx="23" ry="22" fill="url(#glow)"/>
+    <ellipse cx="18" cy="29" rx="14" ry="1.5" fill="#04030e" opacity=".5"/>
+    <path fill="#100912" d="M16 5h3v7h-3zM17 4h4v3h-4zM20 3h3v3h-3zM21 2h4v3h-4zM24 3h3v3h-3zM25 4h4v3h-4zM28 2h3v4h-3z"/>
+    <path fill="#d47242" d="M17 6h1v7h-1zM18 5h4v1h-4zM21 4h1v3h-1zM22 3h4v1h-4zM25 4h1v3h-1zM26 5h4v1h-4zM29 3h1v4h-1z"/>
+    <path fill="#ffc771" d="M19 5h2v1h-2zM23 3h2v1h-2zM28 5h1v1h-1z"/>
+    <path fill="#100912" d="M5 9h29v5h-29zM6 8h27v1h-27zM4 12h29v5h-29zM5 11h27v1h-27zM3 15h29v5h-29zM4 14h27v1h-27zM2 18h29v5h-29zM3 17h27v1h-27zM1 21h29v5h-29zM2 20h27v1h-27zM2 24h27v2h-27zM3 26h25v1h-25z"/>
+    <path fill="#663048" d="M2 22h27v3h-27zM28 20h2v3h-2zM29 17h2v3h-2zM30 14h2v3h-2zM31 11h2v3h-2z"/>
+    <path fill="#c04c36" d="M3 24h24v1h-24zM27 22h1v2h-1z"/>
+    <path fill="#ff8638" d="M6 9h26v3h-26z"/>
+    <path fill="#a63c2c" d="M6 10h26v2h-26z"/>
+    <path fill="#94322b" d="M6 10h2v2h-2z"/>
+    <path fill="#ff702c" d="M6 9h2v2h-2z"/>
+    <path fill="#ffec80" d="M6 9h2v1h-2z"/>
+    <path fill="#361a2e" d="M9 10h2v2h-2z"/>
+    <path fill="#6f4350" d="M9 9h2v2h-2z"/>
+    <path fill="#ad6960" d="M9 9h2v1h-2z"/>
+    <path fill="#361a2e" d="M12 10h2v2h-2z"/>
+    <path fill="#6f4350" d="M12 9h2v2h-2z"/>
+    <path fill="#ad6960" d="M12 9h2v1h-2z"/>
+    <path fill="#361a2e" d="M15 10h2v2h-2z"/>
+    <path fill="#6f4350" d="M15 9h2v2h-2z"/>
+    <path fill="#ad6960" d="M15 9h2v1h-2z"/>
+    <path fill="#361a2e" d="M18 10h2v2h-2z"/>
+    <path fill="#6f4350" d="M18 9h2v2h-2z"/>
+    <path fill="#ad6960" d="M18 9h2v1h-2z"/>
+    <path fill="#361a2e" d="M21 10h2v2h-2z"/>
+    <path fill="#6f4350" d="M21 9h2v2h-2z"/>
+    <path fill="#ad6960" d="M21 9h2v1h-2z"/>
+    <path fill="#ff8638" d="M5 12h26v3h-26z"/>
+    <path fill="#a63c2c" d="M5 13h26v2h-26z"/>
+    <path fill="#361a2e" d="M5 13h2v2h-2z"/>
+    <path fill="#6f4350" d="M5 12h2v2h-2z"/>
+    <path fill="#ad6960" d="M5 12h2v1h-2z"/>
+    <path fill="#883331" d="M8 13h2v2h-2z"/>
+    <path fill="#ffba64" d="M8 12h2v2h-2z"/>
+    <path fill="#ffeda6" d="M8 12h2v1h-2z"/>
+    <path fill="#883331" d="M11 13h2v2h-2z"/>
+    <path fill="#ffba64" d="M11 12h2v2h-2z"/>
+    <path fill="#ffeda6" d="M11 12h2v1h-2z"/>
+    <path fill="#883331" d="M14 13h2v2h-2z"/>
+    <path fill="#ffba64" d="M14 12h2v2h-2z"/>
+    <path fill="#ffeda6" d="M14 12h2v1h-2z"/>
+    <path fill="#883331" d="M17 13h2v2h-2z"/>
+    <path fill="#ffba64" d="M17 12h2v2h-2z"/>
+    <path fill="#ffeda6" d="M17 12h2v1h-2z"/>
+    <path fill="#883331" d="M20 13h2v2h-2z"/>
+    <path fill="#ffba64" d="M20 12h2v2h-2z"/>
+    <path fill="#ffeda6" d="M20 12h2v1h-2z"/>
+    <path fill="#883331" d="M23 13h2v2h-2z"/>
+    <path fill="#ffba64" d="M23 12h2v2h-2z"/>
+    <path fill="#ffeda6" d="M23 12h2v1h-2z"/>
+    <path fill="#883331" d="M26 13h2v2h-2z"/>
+    <path fill="#ffba64" d="M26 12h2v2h-2z"/>
+    <path fill="#ffeda6" d="M26 12h2v1h-2z"/>
+    <path fill="#361a2e" d="M29 13h2v2h-2z"/>
+    <path fill="#6f4350" d="M29 12h2v2h-2z"/>
+    <path fill="#ad6960" d="M29 12h2v1h-2z"/>
+    <path fill="#ff8638" d="M4 15h26v3h-26z"/>
+    <path fill="#a63c2c" d="M4 16h26v2h-26z"/>
+    <path fill="#361a2e" d="M4 16h2v2h-2z"/>
+    <path fill="#6f4350" d="M4 15h2v2h-2z"/>
+    <path fill="#ad6960" d="M4 15h2v1h-2z"/>
+    <path fill="#883331" d="M7 16h2v2h-2z"/>
+    <path fill="#ffba64" d="M7 15h2v2h-2z"/>
+    <path fill="#ffeda6" d="M7 15h2v1h-2z"/>
+    <path fill="#883331" d="M10 16h2v2h-2z"/>
+    <path fill="#ffba64" d="M10 15h2v2h-2z"/>
+    <path fill="#ffeda6" d="M10 15h2v1h-2z"/>
+    <path fill="#883331" d="M13 16h2v2h-2z"/>
+    <path fill="#ffba64" d="M13 15h2v2h-2z"/>
+    <path fill="#ffeda6" d="M13 15h2v1h-2z"/>
+    <path fill="#883331" d="M16 16h2v2h-2z"/>
+    <path fill="#ffba64" d="M16 15h2v2h-2z"/>
+    <path fill="#ffeda6" d="M16 15h2v1h-2z"/>
+    <path fill="#883331" d="M19 16h2v2h-2z"/>
+    <path fill="#ffba64" d="M19 15h2v2h-2z"/>
+    <path fill="#ffeda6" d="M19 15h2v1h-2z"/>
+    <path fill="#883331" d="M22 16h2v2h-2z"/>
+    <path fill="#ffba64" d="M22 15h2v2h-2z"/>
+    <path fill="#ffeda6" d="M22 15h2v1h-2z"/>
+    <path fill="#883331" d="M25 16h2v2h-2z"/>
+    <path fill="#ffba64" d="M25 15h2v2h-2z"/>
+    <path fill="#ffeda6" d="M25 15h2v1h-2z"/>
+    <path fill="#94322b" d="M28 16h2v2h-2z"/>
+    <path fill="#ff702c" d="M28 15h2v2h-2z"/>
+    <path fill="#ffec80" d="M28 15h2v1h-2z"/>
+    <path fill="#ff8638" d="M3 18h26v3h-26z"/>
+    <path fill="#a63c2c" d="M3 19h26v2h-26z"/>
+    <path fill="#361a2e" d="M3 19h2v2h-2z"/>
+    <path fill="#6f4350" d="M3 18h2v2h-2z"/>
+    <path fill="#ad6960" d="M3 18h2v1h-2z"/>
+    <path fill="#883331" d="M6 19h2v2h-2z"/>
+    <path fill="#ffba64" d="M6 18h2v2h-2z"/>
+    <path fill="#ffeda6" d="M6 18h2v1h-2z"/>
+    <path fill="#883331" d="M9 19h2v2h-2z"/>
+    <path fill="#ffba64" d="M9 18h2v2h-2z"/>
+    <path fill="#ffeda6" d="M9 18h2v1h-2z"/>
+    <path fill="#883331" d="M12 19h2v2h-2z"/>
+    <path fill="#ffba64" d="M12 18h2v2h-2z"/>
+    <path fill="#ffeda6" d="M12 18h2v1h-2z"/>
+    <path fill="#883331" d="M15 19h2v2h-2z"/>
+    <path fill="#ffba64" d="M15 18h2v2h-2z"/>
+    <path fill="#ffeda6" d="M15 18h2v1h-2z"/>
+    <path fill="#883331" d="M18 19h2v2h-2z"/>
+    <path fill="#ffba64" d="M18 18h2v2h-2z"/>
+    <path fill="#ffeda6" d="M18 18h2v1h-2z"/>
+    <path fill="#883331" d="M21 19h2v2h-2z"/>
+    <path fill="#ffba64" d="M21 18h2v2h-2z"/>
+    <path fill="#ffeda6" d="M21 18h2v1h-2z"/>
+    <path fill="#883331" d="M24 19h2v2h-2z"/>
+    <path fill="#ffba64" d="M24 18h2v2h-2z"/>
+    <path fill="#ffeda6" d="M24 18h2v1h-2z"/>
+    <path fill="#361a2e" d="M27 19h2v2h-2z"/>
+    <path fill="#6f4350" d="M27 18h2v2h-2z"/>
+    <path fill="#ad6960" d="M27 18h2v1h-2z"/>
+    <path fill="#ff8638" d="M2 21h26v3h-26z"/>
+    <path fill="#a63c2c" d="M2 22h26v2h-26z"/>
+    <path fill="#361a2e" d="M2 22h2v2h-2z"/>
+    <path fill="#6f4350" d="M2 21h2v2h-2z"/>
+    <path fill="#ad6960" d="M2 21h2v1h-2z"/>
+    <path fill="#361a2e" d="M5 22h2v2h-2z"/>
+    <path fill="#6f4350" d="M5 21h2v2h-2z"/>
+    <path fill="#ad6960" d="M5 21h2v1h-2z"/>
+    <path fill="#94322b" d="M8 22h11v2h-11z"/>
+    <path fill="#ff702c" d="M8 21h11v2h-11z"/>
+    <path fill="#ffec80" d="M8 21h11v1h-11z"/>
+    <path fill="#361a2e" d="M20 22h2v2h-2z"/>
+    <path fill="#6f4350" d="M20 21h2v2h-2z"/>
+    <path fill="#ad6960" d="M20 21h2v1h-2z"/>
+    <path fill="#361a2e" d="M23 22h2v2h-2z"/>
+    <path fill="#6f4350" d="M23 21h2v2h-2z"/>
+    <path fill="#ad6960" d="M23 21h2v1h-2z"/>
+    <path fill="#361a2e" d="M26 22h2v2h-2z"/>
+    <path fill="#6f4350" d="M26 21h2v2h-2z"/>
+    <path fill="#ad6960" d="M26 21h2v1h-2z"/>
+    <path fill="#300f24" d="M24 9h5v3h-5z"/>
+    <path fill="#ff473f" d="M25 10h1v1h-1zM27 10h1v1h-1z"/>
+    <path fill="#ffefa6" d="M30 8h2v1h-2zM29 9h3v2h-3z"/>
+    <path fill="#bd5736" d="M29 10h3v1h-3z"/>
+    <path fill="#fff2cc" d="M30 9h1v1h-1z"/>
+    <path fill="#ffcd76" d="M6 4h3v1h-3zM7 3h1v3h-1z"/>
+    <path fill="#ffe2aa" d="M31 23h3v1h-3zM32 22h1v3h-1z"/>
+    <path fill="#ff8d4e" d="M14 3h1v1h-1z"/>
+  </g></defs>
+  <g class="wide">
+    <svg x="100%" overflow="visible"><use href="#sprite" class="device"/></svg>
+    <g class="copy">
+      <g class="label" fill="#fff1dc">
+        <use href="#name"/>
+        <use href="#link" transform="translate(65 0) scale(.56)" fill="#ffb766"/>
+      </g>
+      <text y="45">Fix the Fn keys and put GIFs<tspan x="0" dy="20">on the keyboard display.</tspan></text>
+      <rect y="83" width="7" height="7" rx="1" fill="#ffb766"/>
+      <text class="tech" x="15" y="91">Rust + GTK</text>
+    </g>
+  </g>
+  <svg x="50%" class="small" overflow="visible">
+    <use href="#sprite" transform="translate(-42 7) scale(2.33)"/>
+    <g transform="translate(0 89)"><g class="tiny">
+      <use href="#name" transform="translate(-61 0) scale(2)" fill="#fff1dc"/>
+    </g></g>
+    <text y="126" text-anchor="middle" style="fill:#ffb766">Keyboard tool</text>
+  </svg>
+  </svg>
+</svg>

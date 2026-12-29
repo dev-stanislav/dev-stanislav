@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="37" viewBox="0 0 320 37" role="img" aria-label="CMake, VS Code, PostgreSQL">
+  <defs>
+    <linearGradient id="cap" x2="0" y2="1">
+      <stop stop-color="#42212e"/><stop offset="1" stop-color="#281522"/>
+    </linearGradient>
+    <linearGradient id="accent" x2="0" y2="1">
+      <stop stop-color="#ed4948"/><stop offset="1" stop-color="#b61e39"/>
+    </linearGradient>
+  </defs>
+  <style>
+    text {fill:#ffeed7; font:bold 13.5px Consolas, 'Liberation Mono', monospace; text-anchor:middle}
+    .side {fill:#591c2c;stroke:#7b2837}
+    .top {fill:url(#cap);stroke:#9d4748}
+    .red .side {fill:#8f132a;stroke:#ab2535}
+    .red .top {fill:url(#accent);stroke:#ff8065}
+    .light {fill:#ff543c;opacity:0}
+    @media (prefers-reduced-motion:no-preference) {
+      .light {animation:backlight 9s ease-in-out infinite}
+      @keyframes backlight {0%,22%,100% {opacity:0} 10% {opacity:.34}}
+    }
+  </style>
+  <g transform="translate(0 0)">
+    <rect width="67" height="37" rx="6" fill="#120b13"/>
+    <rect x=".5" y=".5" width="66" height="35" rx="5.5" class="side"/>
+    <rect x="2.5" y=".5" width="62" height="30" rx="5" class="top"/>
+    <rect x="3" y="1" width="61" height="29" rx="5" class="light" style="animation-delay:2.50s"/>
+    <text x="33.5" y="20">CMake</text>
+  </g>
+  <g transform="translate(71 0)">
+    <rect width="83" height="37" rx="6" fill="#120b13"/>
+    <rect x=".5" y=".5" width="82" height="35" rx="5.5" class="side"/>
+    <rect x="2.5" y=".5" width="78" height="30" rx="5" class="top"/>
+    <rect x="3" y="1" width="77" height="29" rx="5" class="light" style="animation-delay:2.85s"/>
+    <text x="41.5" y="20">VS Code</text>
+  </g>
+  <g transform="translate(158 0)">
+    <rect width="107" height="37" rx="6" fill="#120b13"/>
+    <rect x=".5" y=".5" width="106" height="35" rx="5.5" class="side"/>
+    <rect x="2.5" y=".5" width="102" height="30" rx="5" class="top"/>
+    <rect x="3" y="1" width="101" height="29" rx="5" class="light" style="animation-delay:3.29s"/>
+    <text x="53.5" y="20">PostgreSQL</text>
+  </g>
+  <g transform="translate(269 0)" class="red">
+    <rect width="51" height="37" rx="6" fill="#120b13"/>
+    <rect x=".5" y=".5" width="50" height="35" rx="5.5" class="side"/>
+    <rect x="2.5" y=".5" width="46" height="30" rx="5" class="top"/>
+    <rect x="3" y="1" width="45" height="29" rx="5" class="light" style="animation-delay:3.85s"/>
+    <path transform="translate(15.5 6)" fill="#fff2d9" d="M4 1h4v5H4zm8 0h4v5h-4zM0 6h3v5H0zm17 0h3v5h-3zM8 7h4v2h2v2h2v5h-2v1h-3v-1H9v1H6v-1H4v-5h2V9h2z"/>
+  </g>
+</svg>

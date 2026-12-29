@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="37" viewBox="0 0 320 37" role="img" aria-label="C, C++, Rust, Python, JavaScript">
+  <defs>
+    <linearGradient id="cap" x2="0" y2="1">
+      <stop stop-color="#42212e"/><stop offset="1" stop-color="#281522"/>
+    </linearGradient>
+    <linearGradient id="accent" x2="0" y2="1">
+      <stop stop-color="#ed4948"/><stop offset="1" stop-color="#b61e39"/>
+    </linearGradient>
+  </defs>
+  <style>
+    text {fill:#ffeed7; font:bold 13.5px Consolas, 'Liberation Mono', monospace; text-anchor:middle}
+    .side {fill:#591c2c;stroke:#7b2837}
+    .top {fill:url(#cap);stroke:#9d4748}
+    .red .side {fill:#8f132a;stroke:#ab2535}
+    .red .top {fill:url(#accent);stroke:#ff8065}
+    .light {fill:#ff543c;opacity:0}
+    @media (prefers-reduced-motion:no-preference) {
+      .light {animation:backlight 9s ease-in-out infinite}
+      @keyframes backlight {0%,22%,100% {opacity:0} 10% {opacity:.34}}
+    }
+  </style>
+  <g transform="translate(0 0)" class="red">
+    <rect width="30" height="37" rx="6" fill="#120b13"/>
+    <rect x=".5" y=".5" width="29" height="35" rx="5.5" class="side"/>
+    <rect x="2.5" y=".5" width="25" height="30" rx="5" class="top"/>
+    <rect x="3" y="1" width="24" height="29" rx="5" class="light" style="animation-delay:0.00s"/>
+    <text x="15" y="20">C</text>
+  </g>
+  <g transform="translate(34 0)">
+    <rect width="46" height="37" rx="6" fill="#120b13"/>
+    <rect x=".5" y=".5" width="45" height="35" rx="5.5" class="side"/>
+    <rect x="2.5" y=".5" width="41" height="30" rx="5" class="top"/>
+    <rect x="3" y="1" width="40" height="29" rx="5" class="light" style="animation-delay:0.17s"/>
+    <text x="23" y="20">C++</text>
+  </g>
+  <g transform="translate(84 0)">
+    <rect width="54" height="37" rx="6" fill="#120b13"/>
+    <rect x=".5" y=".5" width="53" height="35" rx="5.5" class="side"/>
+    <rect x="2.5" y=".5" width="49" height="30" rx="5" class="top"/>
+    <rect x="3" y="1" width="48" height="29" rx="5" class="light" style="animation-delay:0.42s"/>
+    <text x="27" y="20">Rust</text>
+  </g>
+  <g transform="translate(142 0)">
+    <rect width="70" height="37" rx="6" fill="#120b13"/>
+    <rect x=".5" y=".5" width="69" height="35" rx="5.5" class="side"/>
+    <rect x="2.5" y=".5" width="65" height="30" rx="5" class="top"/>
+    <rect x="3" y="1" width="64" height="29" rx="5" class="light" style="animation-delay:0.71s"/>
+    <text x="35" y="20">Python</text>
+  </g>
+  <g transform="translate(216 0)">
+    <rect width="104" height="37" rx="6" fill="#120b13"/>
+    <rect x=".5" y=".5" width="103" height="35" rx="5.5" class="side"/>
+    <rect x="2.5" y=".5" width="99" height="30" rx="5" class="top"/>
+    <rect x="3" y="1" width="98" height="29" rx="5" class="light" style="animation-delay:1.08s"/>
+    <text x="52" y="20">JavaScript</text>
+  </g>
+</svg>

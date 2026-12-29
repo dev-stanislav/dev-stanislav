@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="88.9" height="34" viewBox="0 0 88.9 34" role="img" aria-label="Discord">
+  <rect x=".5" y=".5" width="87.9" height="33" fill="#22111b" stroke="#86303c" rx="7"/>
+  <path transform="translate(8 9)" fill="#ff796b" fill-rule="evenodd" d="M3 2h3v1h4V2h3v1h1v2h1v3h1v4h-1v1h-2v1h-2v-2H5v2H3v-1H1v-1H0V8h1V5h1V3h1zM4 7v3h2V7zm6 0v3h2V7z"/>
+  <text x="29" y="21.75" font-family="Consolas, Liberation Mono, monospace" font-weight="bold" font-size="13" fill="#fff0dc">Discord</text>
+</svg>

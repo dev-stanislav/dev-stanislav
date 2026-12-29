@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="104.3" height="34" viewBox="0 0 104.3 34" role="img" aria-label="werte.dev">
+  <rect x=".5" y=".5" width="103.3" height="33" fill="#22111b" stroke="#86303c" rx="7"/>
+  <path transform="translate(8 9)" fill="#ff796b" fill-rule="evenodd" d="M5 0h6v1H5zM3 1h2v1H3zm8 0h2v1h-2zM2 2h1v1H2zm11 0h1v1h-1zM1 3h1v2H1zm13 0h1v2h-1zM0 5h16v1H0zm0 1h1v4H0zm15 0h1v4h-1zM0 10h16v1H0zM1 11h1v2H1zm13 0h1v2h-1zM2 13h1v1H2zm11 0h1v1h-1zM3 14h2v1H3zm8 0h2v1h-2zM5 15h6v1H5zM6 1h1v2H6zm3 0h1v2H9zM5 3h1v2H5zm5 0h1v2h-1zM4 6h1v4H4zm7 0h1v4h-1zM5 11h1v2H5zm5 0h1v2h-1zM6 13h1v2H6zm3 0h1v2H9z"/>
+  <text x="29" y="21.75" font-family="Consolas, Liberation Mono, monospace" font-weight="bold" font-size="13" fill="#fff0dc">werte.dev</text>
+</svg>
