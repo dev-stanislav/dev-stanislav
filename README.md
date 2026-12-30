@@ -16,7 +16,7 @@
 <p align="center">
   <a href="https://github.com/dev-stanislav/OS"><img src="./assets/minios.svg" width="49%" alt="MiniOS — a 32-bit OS with its own desktop and terminal, written in C and NASM"></a>
   <a href="https://github.com/dev-stanislav/ajazzak820max-linux"><img src="./assets/ak820.svg" width="49%" alt="AK820 Linux — a Rust and GTK utility for the Fn keys and keyboard display"></a>
-  <a href="https://github.com/dev-stanislav/Metalik"><img src="./assets/metalik.svg" width="49%" alt="Metalik — an iPhone metal detector built with Swift and UIKit"></a>
+  <a href="https://github.com/dev-stanislav/uninstall-tool"><img src="./assets/uninstall-tool.svg" width="49%" alt="uninstall-tool — a Windows uninstaller that removes apps and leftover files, built with C++ and Win32"></a>
   <a href="https://github.com/dev-stanislav/TreeCreate"><img src="./assets/treecreate.svg" width="49%" alt="TreeCreate — a Python tool that saves a directory tree as plain text"></a>
 </p>
 

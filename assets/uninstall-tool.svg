@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="148" role="img" aria-labelledby="heading subtitle">
+  <title id="heading">uninstall-tool</title>
+  <desc id="subtitle">Remove Windows apps and their leftover files. Built with C++ and Win32.</desc>
+  <defs>
+    <linearGradient id="base" x2="1" y2=".2">
+      <stop stop-color="#130f18"/><stop offset="1" stop-color="#1d1027"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#d84ffa" stop-opacity=".32"/><stop offset="1" stop-color="#d84ffa" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="8" height="8" patternUnits="userSpaceOnUse">
+      <rect x="2" y="2" width="1.5" height="1.5" fill="#e8a2ff" opacity=".29"/>
+    </pattern>
+    <linearGradient id="fade"><stop offset=".45"/><stop offset="1" stop-color="white"/></linearGradient>
+    <mask id="right"><rect width="100%" height="100%" fill="url(#fade)"/></mask>
+    <path id="name" d="M0 2h1v1h-1zM4 2h1v1h-1zM0 3h1v1h-1zM4 3h1v1h-1zM0 4h1v1h-1zM4 4h1v1h-1zM0 5h1v1h-1zM4 5h1v1h-1zM1 6h4v1h-4zM6 2h4v1h-4zM6 3h1v1h-1zM10 3h1v1h-1zM6 4h1v1h-1zM10 4h1v1h-1zM6 5h1v1h-1zM10 5h1v1h-1zM6 6h1v1h-1zM10 6h1v1h-1zM13 0h1v1h-1zM12 2h2v1h-2zM13 3h1v1h-1zM13 4h1v1h-1zM13 5h1v1h-1zM12 6h3v1h-3zM16 2h4v1h-4zM16 3h1v1h-1zM20 3h1v1h-1zM16 4h1v1h-1zM20 4h1v1h-1zM16 5h1v1h-1zM20 5h1v1h-1zM16 6h1v1h-1zM20 6h1v1h-1zM23 2h4v1h-4zM22 3h1v1h-1zM23 4h3v1h-3zM26 5h1v1h-1zM22 6h4v1h-4zM29 1h1v1h-1zM28 2h4v1h-4zM29 3h1v1h-1zM29 4h1v1h-1zM29 5h1v1h-1zM31 5h1v1h-1zM30 6h2v1h-2zM34 2h3v1h-3zM37 3h1v1h-1zM34 4h4v1h-4zM33 5h1v1h-1zM37 5h1v1h-1zM34 6h4v1h-4zM39 0h2v1h-2zM40 1h1v1h-1zM40 2h1v1h-1zM40 3h1v1h-1zM40 4h1v1h-1zM40 5h1v1h-1zM39 6h3v1h-3zM43 0h2v1h-2zM44 1h1v1h-1zM44 2h1v1h-1zM44 3h1v1h-1zM44 4h1v1h-1zM44 5h1v1h-1zM43 6h3v1h-3zM47 4h5v1h-5zM54 1h1v1h-1zM53 2h4v1h-4zM54 3h1v1h-1zM54 4h1v1h-1zM54 5h1v1h-1zM56 5h1v1h-1zM55 6h2v1h-2zM59 2h3v1h-3zM58 3h1v1h-1zM62 3h1v1h-1zM58 4h1v1h-1zM62 4h1v1h-1zM58 5h1v1h-1zM62 5h1v1h-1zM59 6h3v1h-3zM65 2h3v1h-3zM64 3h1v1h-1zM68 3h1v1h-1zM64 4h1v1h-1zM68 4h1v1h-1zM64 5h1v1h-1zM68 5h1v1h-1zM65 6h3v1h-3zM70 0h2v1h-2zM71 1h1v1h-1zM71 2h1v1h-1zM71 3h1v1h-1zM71 4h1v1h-1zM71 5h1v1h-1zM70 6h3v1h-3z"/>
+    <path id="link" d="M3 0h6v6H7V3H6v1H5v1H4v1H3v1H2v1H0V6h1V5h1V4h1V3h1V2H3z"/>
+  </defs>
+  <style>
+    text {font: 15px 'Segoe UI', Helvetica, Arial, sans-serif;fill:#f3e8e5}
+    .tech {font:bold 13px Consolas, 'Liberation Mono', monospace;fill:#e8a2ff}
+    .copy {transform:translate(22px,25px)}
+    .label {transform:scale(2.65)}
+    .device {transform:translate(-133px,20px) scale(3.25)}
+    .small {display:none}
+    @media (max-width:383px) {
+      .label {transform:scale(2.35)}
+    }
+    @media (max-width:354px) {
+      .copy {transform:translate(15px,25px)}
+      .label {transform:scale(2.3)}
+      .device {transform:translate(-102px,30px) scale(2.6)}
+      text {font-size:13px}
+    }
+    @media (max-width:317px) {
+      .label {transform:scale(1.98)}
+    }
+    @media (max-width:285px) {
+      .wide {display:none}
+      .small {display:inline}
+      text {font-size:13px}
+    }
+    @media (max-width:164px) {
+      .tiny {transform:scale(.90)}
+    }
+    @media (max-width:144px) {
+      .tiny {transform:scale(.77)}
+      text {font-size:12px}
+    }
+  </style>
+  <svg x=".5%" y="2" width="99%" height="144">
+  <rect width="100%" height="100%" rx="12" fill="url(#base)"/>
+  <rect width="100%" height="100%" rx="12" fill="url(#dots)" mask="url(#right)"/>
+  <rect width="100%" height="100%" rx="12" fill="none" stroke="#e8a2ff" stroke-opacity=".35" stroke-width="2"/>
+  <defs><g id="sprite" shape-rendering="crispEdges">
+    <ellipse cx="18" cy="16" rx="23" ry="22" fill="url(#glow)"/>
+    <ellipse cx="18" cy="29" rx="14" ry="1.5" fill="#04030e" opacity=".5"/>
+    <path fill="#120b24" d="M9 2h17v1h2v2h2v2h1v17h-1v2h-2v2h-2v1H9v-1H7v-2H5v-2H4V7h1V5h2V3h2z"/>
+    <path fill="#412979" d="M9 3h17v1h2v2h1v1h1v17h-1v2h-2v1h-2v1H9v-1H7v-2H6v-2H5V7h1V5h2V4h1z"/>
+    <path fill="#8166fc" d="M9 3h16v1h2v1h1v2h1v16h-1v2h-2v1H9v-1H7v-2H6v-1H5V7h1V5h2V4h1z"/>
+    <path fill="#6548db" d="M5 14h5v2h5v-1h7v-2h4v-2h3v12h-1v2h-2v1H9v-1H7v-2H6v-1H5z"/>
+    <path fill="#5837bf" d="M6 20h3v2h3v1h5v1h3v-1h7v-4h2v4h-1v2h-2v1H9v-1H7v-2H6z"/>
+    <path fill="#a48aff" d="M9 3h16v1h2v1h1v1h-4V5H11v1H9v1H8v2H7v4H5V7h1V5h2V4h1zM28 7h1v3h-1z"/>
+    <path fill="#f4d6ff" d="M9 3h10v1H9zM7 4h2v1H7zM6 5h1v2H6zM5 7h1v4H5z"/>
+    <path fill="#c49aff" d="M5 11h1v6H5zM8 6h1v1H8zM24 4h2v1h-2z"/>
+    <path fill="#362471" d="M8 18h2v-1h2v-1h2v-1h6v1h2v1h2v1h2v2h-2v1h-2v1h-2v1h-2v1h-2v-1h-2v-1h-2v-1h-2v-1H8z"/>
+    <path fill="#57cfce" d="M8 18h2v-1h2v-1h2v-1h6v1h2v1h2v1h2v1h-2v1h-2v1h-2v1h-2v1h-2v-1h-2v-1h-2v-1h-2v-1H8z"/>
+    <path fill="#87ffde" d="M9 18h2v-1h2v-1h8v1h2v1h2v1h-3v1h-2v1h-2v1h-2v-1h-2v-1h-2v-1H9z"/>
+    <path fill="#3f2d94" d="M8 14h2v-1h2v-1h2v-1h6v1h2v1h2v1h2v2h-2v1h-2v1h-2v1h-2v1h-2v-1h-2v-1h-2v-1h-2v-1H8z"/>
+    <path fill="#a19aff" d="M8 14h2v-1h2v-1h2v-1h6v1h2v1h2v1h2v1h-2v1h-2v1h-2v1h-2v1h-2v-1h-2v-1h-2v-1h-2v-1H8z"/>
+    <path fill="#d8ceff" d="M9 14h2v-1h2v-1h8v1h2v1h2v1h-3v1h-2v1h-2v1h-2v-1h-2v-1h-2v-1H9z"/>
+    <path fill="#49349e" d="M8 10h2V9h2V8h2V7h2V6h2v1h2v1h2v1h2v1h2v2h-2v1h-2v1h-2v1h-2v1h-2v-1h-2v-1h-2v-1h-2v-1H8z"/>
+    <path fill="#f0eaff" d="M8 10h2V9h2V8h2V7h2V6h2v1h2v1h2v1h2v1h2v1h-2v1h-2v1h-2v1h-2v1h-2v-1h-2v-1h-2v-1h-2v-1H8z"/>
+    <path fill="#fffdf4" d="M8 10h2V9h2V8h2V7h2V6h2v1h2v1h2v1h2v1h-3v1h-3v1h-3v1h-3v-1h-2v-1H8z"/>
+    <path fill="#210f2d" d="M25 18h5v1h2v2h1v6h-1v2h-2v1h-6v-1h-2v-2h-1v-6h1v-2h3z"/>
+    <path fill="#b12962" d="M25 19h5v1h1v1h1v6h-1v1h-2v1h-5v-1h-1v-1h-1v-6h1v-1h2z"/>
+    <path fill="#ff577e" d="M25 19h4v1h2v2h1v3h-1v1h-1v1h-6v-1h-1v-1h-1v-3h1v-2h2z"/>
+    <path fill="#ffa6a8" d="M25 19h4v1h-4zM23 20h2v1h-2zM22 22h1v2h-1z"/>
+    <path fill="#fff6e2" d="M24 23h6v2h-6z"/>
+    <path fill="#ffa9de" d="M1 7h3v1H1zM2 6h1v3H2zM32 14h1v1h-1z"/>
+    <path fill="#f2c7ff" d="M30 4h3v1h-3zM31 3h1v3h-1zM3 25h3v1H3zM4 24h1v3H4z"/>
+    <path fill="#fff2cc" d="M1 19h1v1H1zM32 9h1v1h-1zM8 29h1v1H8z"/>
+  </g></defs>
+  <g class="wide">
+    <svg x="100%" overflow="visible"><use href="#sprite" class="device"/></svg>
+    <g class="copy">
+      <g class="label" fill="#fff1dc">
+        <use href="#name"/>
+        <use href="#link" transform="translate(77 0) scale(.56)" fill="#e8a2ff"/>
+      </g>
+      <text y="45">Remove Windows apps<tspan x="0" dy="20">and their leftover files.</tspan></text>
+      <rect y="83" width="7" height="7" rx="1" fill="#e8a2ff"/>
+      <text class="tech" x="15" y="91">C++ + Win32</text>
+    </g>
+  </g>
+  <svg x="50%" class="small" overflow="visible">
+    <use href="#sprite" transform="translate(-42 7) scale(2.33)"/>
+    <g transform="translate(0 89)"><g class="tiny">
+      <use href="#name" transform="translate(-73 0) scale(2)" fill="#fff1dc"/>
+    </g></g>
+    <text y="126" text-anchor="middle" style="fill:#e8a2ff">Windows uninstaller</text>
+  </svg>
+  </svg>
+</svg>
